@@ -1,0 +1,740 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+  }
+  
+  body, html {
+    height: 100%;
+    width: 100%;
+  }
+  
+  .background {
+    position: relative;
+    background:  url('https://assets.nflxext.com/ffe/siteui/vlv3/your-custom-background.jpg') center/cover no-repeat;
+    height: 100vh;
+    width: 100%;
+  }
+  
+  .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.6), rgba(0,0,0,0.8)), url("images/IN-en-20250721-TRIFECTA-perspective_cadc8408-df6e-4313-a05d-daa9dcac139f_large.jpg");
+    z-index: 1;
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+  }
+  
+  /* Navbar */
+  .navbar {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.4rem 7rem;
+}
+  
+  .logo img {
+    width: 150px;
+  }
+  
+  .nav-right {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+  
+  .language {
+    padding: 0.5rem 0.8rem;
+    border: none;
+    background: rgba(0,0,0,0.5);
+    color: white;
+    border-radius: 2px;
+  }
+  
+  .sign-in {
+    background-color: #e50914;
+    color: white;
+    padding: 0.4rem 1rem;
+    border: none;
+    border-radius: 2px;
+    cursor: pointer;
+    font-weight: 700;
+  }
+
+  .sign-in:hover{
+    background-color: #da0812;
+  }
+  
+  /* Hero Section */
+  .hero {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    color: white;
+    margin-top: 11rem;
+    padding: 0 1rem;
+  }
+  
+  .hero h1 {
+    font-family: unset;
+        font-size: 3.5rem;
+        font-weight: 900;
+  }
+  
+  .subtitle {
+        font-family: unset;
+        font-size: 1.25rem;
+        font-weight: 500;
+  }
+  
+  .description {
+    font-size: 1.1rem;
+    margin-top: 1rem;
+  }
+  
+  .email-form {
+    margin-top: 1.5rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+  }
+
+  .email-form input {
+    padding: 20px 10px 5px 20px;
+    font-size: 15px;
+    border: none;
+    border-radius: 6px;
+    background: none;
+    backdrop-filter: brightness(0.5);
+    min-width: 400px;
+    height: 57px;
+    color: white;
+    caret-color: rgb(255, 255, 255);
+    border: 1px solid rgb(133, 133, 133);
+}
+
+.input-box{
+    min-width: 400px;
+    height: 57px;
+    position: relative;
+}
+
+
+.input-box label {
+    
+    position: absolute;
+    top: 34%;
+    left: 19px;
+    transform: translateY(-10%);
+    font-size: 17px;
+    color: #c2c2c2;
+    transition: .3s ease;
+}
+
+
+
+.input-box input:focus ~ label,
+.input-box input:valid ~ label{
+    padding-top:10px ;
+    top: 0.1px;
+    color: #ffffff;
+    font-size:12px ;
+}
+
+  
+.email-form button {
+    padding: 0rem 1.5rem;
+    font-size: 25px;
+    background-color: #e50914;
+    color: white;
+    border: none;
+    border-radius: 2px;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.email-form button:hover{
+    background-color:#d30913;
+}
+
+.main-content{
+    width: 100%;
+    
+    background-color: black;
+    padding:  1.4rem 7rem;
+}
+
+.circle{
+    width: 100%;
+  
+}
+
+
+
+.curve {
+    width: 100%;
+    left: 0px;
+    height: 70px;
+    background-color: #000000;
+    border-top: 4px solid #ff0056 ;
+    border-radius: 50% 50% 0 0;
+    position: absolute;
+    top: 96%;
+    z-index: 12;
+    background: radial-gradient(50% 500% at 50% -420%, rgba(64, 97, 231, 0.4) 80%, rgba(0, 0, 0, 0.1) 100%), black;
+}
+
+
+.main-content h2 {
+  color: white;
+  font-size: 1.5rem;
+  margin-top: 25px;
+}
+
+.slider-container {
+  position: relative;
+  max-width: 100%;
+  margin: auto;
+  overflow: hidden;
+  padding: 20px 0;
+}
+.slider-track {
+  display: flex;
+  transition: transform 0.5s ease;
+}
+.slide {
+  flex: 0 0 calc(16.00% - 9px);
+  margin: 0 7px;
+  position: relative;
+}
+.slide img {
+  width: 100%;
+  border-radius: 8px;
+  display: block;
+  object-fit: cover;
+  cursor: pointer;
+}
+.number-badge {
+  position: absolute;
+  left: -15px;
+  bottom: 10px;
+  font-size: 6rem;
+  font-weight: bold;
+  -webkit-text-stroke: 2px rgb(255, 255, 255);
+  color: rgb(0, 0, 0);
+  z-index: 2;
+}
+.nav-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.5);
+  border: none;
+  color: white;
+  padding: 10px;
+  cursor: pointer;
+  z-index: 3;
+  font-size: 20px;
+}
+.prev {
+  left: 0;
+}
+.next {
+  right: 0;
+}
+
+.reasons-container{
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.reasons-container .box {
+  background: linear-gradient(149deg, #192247 0%, #210e17 96.86%);
+  margin-top: 10px;
+  border-radius: 12px;
+  padding: 21px;
+  max-width: 293px;
+  min-height: 280px;
+    padding: 6px 4px 15px 15px;
+}
+
+.box .heading{
+  color: white;
+  font-size: 24px;
+}
+
+.box .para {
+  color: #979797;
+  font-size: 20px;
+  font-weight: 600;
+  margin-top: 30px;
+}
+
+.faqs{
+  width: 100%;
+  background-color: black;
+  padding: 1.4rem 7rem;
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+}
+
+.faqs h2{
+  color: white;
+  font-size: 1.5rem;
+  margin-top: 25px;
+  margin-bottom: 20px;
+}
+
+.question{
+  width: 100%;
+  height: 84px;
+  background-color: rgb(45,45,45);
+  display: flex;
+  padding: 10px 30px;
+  align-items: center;
+  justify-content: space-between;
+  transition: 0.5s;
+  
+  
+}
+
+.question:hover{
+  background-color: rgb(66, 66, 66);
+  cursor: pointer;
+}
+
+.faq h3 {
+  color: white;
+  font-size: 1.8rem;
+  font-weight: 400;
+}
+.faq span{
+  font-size: 40px;
+  color: white;
+}
+
+
+.faq .answer{
+  background-color: rgb(45,45,45);
+  padding: 20px 30px;
+  margin-top: 1px;
+  margin-bottom: 10px;
+  display: none;
+  transition: .5s ease-in;
+}
+
+.faq .answer.active{
+  display: block;
+  transition: .5s ease-in;
+}
+
+
+
+.faq .answer p{
+  font-size: 27px;
+  margin-bottom: 25px;
+  color: white;
+}
+
+.foot{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  background-color: black;
+  padding-bottom: 40px;
+}
+
+.foot p{
+  color: white;
+  margin-top: 30px;
+  font-size: 18px;
+}
+
+.foot .input-box input{
+  min-width: 490px;
+}
+
+.contact {
+  width: 100%;
+  background-color: #000000;
+  padding: 2rem 7rem 7rem 7rem;
+}
+
+.contact p{
+  color: #b6b6b6;
+  font-size: 17px;
+  margin-bottom: 20px;
+}
+
+.contact p span{
+  text-decoration: underline;
+}
+
+
+.contact-container{
+  width: 100%;
+}
+
+.list{
+  height: 27vh;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  gap: 22px;
+  font-size: 17px;
+}
+
+.list li{
+  text-decoration: underline;
+  list-style: none;
+  color:#b6b6b6;
+  cursor: pointer;
+}
+
+.list li:active{
+  color: rgb(212, 2, 2);
+  cursor: pointer;
+}
+
+.contact .language {
+  padding: 0.5rem 0.8rem;
+  background: rgb(28 28 28 / 50%);
+  color: white;
+  border-radius: 2px;
+  border: 1px solid #656565;
+  padding-right: 40px;
+  margin-bottom: 31px;
+}
+
+.learnmore{
+  color: #3960ff;
+  cursor: pointer;
+}
+
+
+
+
+
+
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .hero h1 {
+      font-size: 34px;
+    }
+
+    .overlay {
+    
+        background: linear-gradient(rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.9)), url(images/IN-en-20250721-TRIFECTA-perspective_cadc8408-df6e-4313-a05d-daa9dcac139f_large.jpg);
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+
+    .subtitle {
+      margin-top: 5px;
+  }
+
+    .logo img {
+        width: 85px;
+    }
+  
+    .email-form {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    .navbar {
+        padding: 20px;
+    }
+
+    .input-box{
+        min-width: 350px;
+    }
+
+    .email-form input {
+        min-width: 350px;
+      
+  }
+
+  .hero {
+    margin-top: 6rem;
+}
+
+.email-form button {
+    padding: 15px;
+    font-size: 23px;
+    background-color: #e50914;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 700;
+    margin-top: 15px;
+}
+
+.main-content {
+  padding: 1.4rem 2rem;
+}
+.slide {
+  flex: 0 0 calc(33.33% - 9px);
+}
+.box .para {
+  font-size: 18px;
+}
+
+.reasons-container {
+  display: flex
+;
+  /* height: 91vh; */
+  gap: 20px;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.reasons-container .box {
+  background: linear-gradient(149deg, #192247 0%, #210e17 96.86%);
+  margin-top: 10px;
+  border-radius: 12px;
+  padding: 21px;
+  min-width: 100%;
+  min-height: 190px;
+  padding: 6px 4px 15px 15px;
+}
+
+.circle {
+  width: 100%;
+}
+
+.faqs {
+  width: 100%;
+  background-color: black;
+  padding: 1.4rem 1rem;
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+}
+
+.faq h3 {
+  color: white;
+  font-size: 1.3rem;
+  font-weight: 400;
+}
+
+.faq .answer p {
+  font-size: 17px;
+  margin-bottom: 25px;
+  color: white;
+}
+
+.faqs h2 {
+  color: white;
+  font-size: 1.5rem;
+  margin-top: 25px;
+  margin-bottom: 20px;
+  padding-left: 15px;
+}
+
+.foot .input-box input {
+  min-width: 365px;
+}
+
+.foot .email-form {
+  align-items: flex-start;
+}
+
+.foot p {
+  color: white;
+  margin-top: 30px;
+  font-size: 18px;
+  padding: 0.2rem 1.2rem;
+}
+
+.contact {
+  width: 100%;
+  background-color: #000000;
+  padding: 1rem 1rem 7rem 1rem;
+}
+
+.list {
+  min-height: 650px;
+  display: flex
+;
+  flex-direction: column;
+  flex-wrap: wrap;
+  font-size: 17px;
+  margin-bottom: 10px;
+}
+
+.contact p {
+  color: #b6b6b6;
+  font-size: 17px;
+  margin-bottom: 20px;
+  line-height: 22px;
+}
+}
+
+  
+
+@media screen and (max-width: 900px) and (orientation: landscape) {
+
+
+    .background {
+        position: relative;
+        background: url(https://assets.nflxext.com/ffe/siteui/vlv3/your-custom-background.jpg) center / cover no-repeat;
+        height: 587px;
+        width: 100%;
+    }
+
+    .hero h1 {
+        font-size: 50px;
+      }
+  
+      .overlay {
+      
+          background: linear-gradient(rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.9)), url(images/IN-en-20250721-TRIFECTA-perspective_cadc8408-df6e-4313-a05d-daa9dcac139f_large.jpg);
+          background-size: cover;
+          background-repeat: no-repeat;
+      }
+  
+      .subtitle {
+        margin-top: 5px;
+    }
+  
+      .logo img {
+          width: 85px;
+      }
+    
+      .email-form {
+        flex-direction: column;
+        align-items: center;
+      }
+    
+      .navbar {
+          padding: 20px;
+      }
+  
+      .input-box{
+          min-width: 350px;
+      }
+  
+      .email-form input {
+          min-width: 350px;
+        
+    }
+  
+    .hero {
+      margin-top: 6rem;
+  }
+  
+  .email-form button {
+      padding: 15px;
+      font-size: 23px;
+      background-color: #e50914;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 700;
+      margin-top: 15px;
+  }
+
+  .curve {
+    width: 100%;
+    left: 0px;
+    height: 70px;
+    background-color: #000000;
+    border-top: 4px solid #ff0056;
+    border-radius: 50% 50% 0 0;
+    position: absolute;
+    top: 568px;
+    z-index: 12;
+    background: radial-gradient(50% 500% at 50% -420%, rgba(64, 97, 231, 0.4) 80%, rgba(0, 0, 0, 0.1) 100%), black;
+}
+
+.reasons-container {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.reasons-container .box {
+  background: linear-gradient(149deg, #192247 0%, #210e17 96.86%);
+  margin-top: 10px;
+  border-radius: 12px;
+  padding: 21px;
+  min-width: 100%;
+  min-height: 190px;
+  padding: 6px 4px 15px 15px;
+}
+
+.main-content h2 {
+  color: white;
+  font-size: 1.5rem;
+  margin-top: 25px;
+}
+
+.faqs {
+  width: 100%;
+  background-color: black;
+  padding: 1.4rem 1rem;
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+}
+
+.main-content {
+  padding: 1.4rem 1rem;
+}
+
+.question {
+  width: 100%;
+  height: 84px;
+  background-color: rgb(45, 45, 45);
+  display: flex;
+  padding: 10px 30px;
+  align-items: center;
+  justify-content: space-between;
+  transition: 0.5s;
+}
+
+.foot .email-form {
+  align-items: flex-start;
+}
+
+.foot .input-box input {
+  min-width: 515px;
+}
+
+.list {
+  min-height: 160px;
+  display: flex
+;
+  flex-direction: column;
+  flex-wrap: wrap;
+  font-size: 17px;
+  margin-bottom: 10px;
+}
+
+.contact {
+  width: 100%;
+  background-color: #000000;
+  padding: 1rem 1rem 7rem 1rem;
+}
+
+}
